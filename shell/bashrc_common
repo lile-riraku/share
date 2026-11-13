@@ -6,7 +6,6 @@ setup() {
 	PROMPT_COMMAND="set_terminal_title${PROMPT_COMMAND:+;$PROMPT_COMMAND}"
 
 	### Alias ###
-	alias cdw='cd $WORK'
 	alias beep="osascript -e 'beep'"
 	alias ll='ls -l --color=always'
 	alias lh='ll -t | head -n '
