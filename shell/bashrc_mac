@@ -1,0 +1,4 @@
+### Setup for MacOS ###
+
+export SYSAPP="/System/Applications/Utilities"
+export USERAPP="/Applications"
