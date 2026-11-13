@@ -1,4 +1,4 @@
 ### Setup for MacOS ###
 
-export SYSAPP="/System/Applications"
-export USERAPP="/Applications"
+export SAPP="/System/Applications"
+export UAPP="/Applications"
