@@ -2,3 +2,5 @@
 
 export SAPP="/System/Applications"
 export UAPP="/Applications"
+
+alias dsn="pmset displaysleepnow"
