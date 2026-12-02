@@ -23,7 +23,7 @@ load_modules() {
 	local module_name
 
     for module_name in "${modules[@]}"; do
-        module unload "$module_name" >/dev/null 2>&1 || true
+        module unload "$module_name" || true
         module load "$module_name"
     done
 }
